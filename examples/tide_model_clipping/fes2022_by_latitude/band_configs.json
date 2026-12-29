@@ -1,0 +1,66 @@
+[
+    {
+        "tag": "80S_60S",
+        "lat_min": -80,
+        "lat_max": -60,
+        "ocean_tide_dir": "E:\\CoastSat-master\\CoastSat-master\\examples\\tide_model_clipping\\fes2022_by_latitude\\ocean_tide_80S_60S",
+        "load_tide_dir": "E:\\CoastSat-master\\CoastSat-master\\examples\\tide_model_clipping\\fes2022_by_latitude\\load_tide_80S_60S",
+        "yaml": "E:\\CoastSat-master\\CoastSat-master\\examples\\tide_model_clipping\\fes2022_by_latitude\\fes2022_80S_60S.yaml"
+    },
+    {
+        "tag": "60S_40S",
+        "lat_min": -60,
+        "lat_max": -40,
+        "ocean_tide_dir": "E:\\CoastSat-master\\CoastSat-master\\examples\\tide_model_clipping\\fes2022_by_latitude\\ocean_tide_60S_40S",
+        "load_tide_dir": "E:\\CoastSat-master\\CoastSat-master\\examples\\tide_model_clipping\\fes2022_by_latitude\\load_tide_60S_40S",
+        "yaml": "E:\\CoastSat-master\\CoastSat-master\\examples\\tide_model_clipping\\fes2022_by_latitude\\fes2022_60S_40S.yaml"
+    },
+    {
+        "tag": "40S_20S",
+        "lat_min": -40,
+        "lat_max": -20,
+        "ocean_tide_dir": "E:\\CoastSat-master\\CoastSat-master\\examples\\tide_model_clipping\\fes2022_by_latitude\\ocean_tide_40S_20S",
+        "load_tide_dir": "E:\\CoastSat-master\\CoastSat-master\\examples\\tide_model_clipping\\fes2022_by_latitude\\load_tide_40S_20S",
+        "yaml": "E:\\CoastSat-master\\CoastSat-master\\examples\\tide_model_clipping\\fes2022_by_latitude\\fes2022_40S_20S.yaml"
+    },
+    {
+        "tag": "20S_00N",
+        "lat_min": -20,
+        "lat_max": 0,
+        "ocean_tide_dir": "E:\\CoastSat-master\\CoastSat-master\\examples\\tide_model_clipping\\fes2022_by_latitude\\ocean_tide_20S_00N",
+        "load_tide_dir": "E:\\CoastSat-master\\CoastSat-master\\examples\\tide_model_clipping\\fes2022_by_latitude\\load_tide_20S_00N",
+        "yaml": "E:\\CoastSat-master\\CoastSat-master\\examples\\tide_model_clipping\\fes2022_by_latitude\\fes2022_20S_00N.yaml"
+    },
+    {
+        "tag": "00N_20N",
+        "lat_min": 0,
+        "lat_max": 20,
+        "ocean_tide_dir": "E:\\CoastSat-master\\CoastSat-master\\examples\\tide_model_clipping\\fes2022_by_latitude\\ocean_tide_00N_20N",
+        "load_tide_dir": "E:\\CoastSat-master\\CoastSat-master\\examples\\tide_model_clipping\\fes2022_by_latitude\\load_tide_00N_20N",
+        "yaml": "E:\\CoastSat-master\\CoastSat-master\\examples\\tide_model_clipping\\fes2022_by_latitude\\fes2022_00N_20N.yaml"
+    },
+    {
+        "tag": "20N_40N",
+        "lat_min": 20,
+        "lat_max": 40,
+        "ocean_tide_dir": "E:\\CoastSat-master\\CoastSat-master\\examples\\tide_model_clipping\\fes2022_by_latitude\\ocean_tide_20N_40N",
+        "load_tide_dir": "E:\\CoastSat-master\\CoastSat-master\\examples\\tide_model_clipping\\fes2022_by_latitude\\load_tide_20N_40N",
+        "yaml": "E:\\CoastSat-master\\CoastSat-master\\examples\\tide_model_clipping\\fes2022_by_latitude\\fes2022_20N_40N.yaml"
+    },
+    {
+        "tag": "40N_60N",
+        "lat_min": 40,
+        "lat_max": 60,
+        "ocean_tide_dir": "E:\\CoastSat-master\\CoastSat-master\\examples\\tide_model_clipping\\fes2022_by_latitude\\ocean_tide_40N_60N",
+        "load_tide_dir": "E:\\CoastSat-master\\CoastSat-master\\examples\\tide_model_clipping\\fes2022_by_latitude\\load_tide_40N_60N",
+        "yaml": "E:\\CoastSat-master\\CoastSat-master\\examples\\tide_model_clipping\\fes2022_by_latitude\\fes2022_40N_60N.yaml"
+    },
+    {
+        "tag": "60N_80N",
+        "lat_min": 60,
+        "lat_max": 80,
+        "ocean_tide_dir": "E:\\CoastSat-master\\CoastSat-master\\examples\\tide_model_clipping\\fes2022_by_latitude\\ocean_tide_60N_80N",
+        "load_tide_dir": "E:\\CoastSat-master\\CoastSat-master\\examples\\tide_model_clipping\\fes2022_by_latitude\\load_tide_60N_80N",
+        "yaml": "E:\\CoastSat-master\\CoastSat-master\\examples\\tide_model_clipping\\fes2022_by_latitude\\fes2022_60N_80N.yaml"
+    }
+]

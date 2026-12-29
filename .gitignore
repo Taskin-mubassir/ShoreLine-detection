@@ -22,3 +22,11 @@
 /examples/tide_model_clipping/*.yaml
 .vscode/settings.json
 .vscode/launch.json
+
+examples/tide_model_clipping
+fes2022b/**
+output/**
+/.tmp.driveupload/
+
+
+CoastSat.webgis/**

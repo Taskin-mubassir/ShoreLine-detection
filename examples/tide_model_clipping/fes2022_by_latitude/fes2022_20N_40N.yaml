@@ -1,0 +1,84 @@
+radial:
+  cartesian:
+    amplitude: amplitude
+    latitude: lat
+    longitude: lon
+    paths:
+      2N2: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\2n2_fes2022.nc
+      Eps2: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\eps2_fes2022.nc
+      J1: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\j1_fes2022.nc
+      K1: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\k1_fes2022.nc
+      K2: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\k2_fes2022.nc
+      L2: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\l2_fes2022.nc
+      Lambda2: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\lambda2_fes2022.nc
+      M2: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\m2_fes2022.nc
+      M3: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\m3_fes2022.nc
+      M4: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\m4_fes2022.nc
+      M6: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\m6_fes2022.nc
+      M8: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\m8_fes2022.nc
+      MKS2: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\mks2_fes2022.nc
+      MN4: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\mn4_fes2022.nc
+      MS4: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\ms4_fes2022.nc
+      MSf: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\msf_fes2022.nc
+      Mf: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\mf_fes2022.nc
+      Mm: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\mm_fes2022.nc
+      Msqm: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\msqm_fes2022.nc
+      Mtm: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\mtm_fes2022.nc
+      Mu2: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\mu2_fes2022.nc
+      N2: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\n2_fes2022.nc
+      N4: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\n4_fes2022.nc
+      Nu2: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\nu2_fes2022.nc
+      O1: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\o1_fes2022.nc
+      P1: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\p1_fes2022.nc
+      Q1: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\q1_fes2022.nc
+      R2: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\r2_fes2022.nc
+      S1: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\s1_fes2022.nc
+      S2: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\s2_fes2022.nc
+      S4: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\s4_fes2022.nc
+      Sa: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\sa_fes2022.nc
+      Ssa: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\ssa_fes2022.nc
+      T2: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\load_tide_20N_40N\t2_fes2022.nc
+    phase: phase
+tide:
+  cartesian:
+    amplitude: amplitude
+    dynamic:
+    - A5
+    latitude: lat
+    longitude: lon
+    paths:
+      2N2: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\2n2_fes2022.nc
+      Eps2: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\eps2_fes2022.nc
+      J1: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\j1_fes2022.nc
+      K1: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\k1_fes2022.nc
+      K2: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\k2_fes2022.nc
+      L2: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\l2_fes2022.nc
+      Lambda2: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\lambda2_fes2022.nc
+      M2: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\m2_fes2022.nc
+      M3: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\m3_fes2022.nc
+      M4: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\m4_fes2022.nc
+      M6: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\m6_fes2022.nc
+      M8: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\m8_fes2022.nc
+      MKS2: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\mks2_fes2022.nc
+      MN4: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\mn4_fes2022.nc
+      MS4: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\ms4_fes2022.nc
+      MSf: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\msf_fes2022.nc
+      Mf: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\mf_fes2022.nc
+      Mm: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\mm_fes2022.nc
+      Msqm: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\msqm_fes2022.nc
+      Mtm: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\mtm_fes2022.nc
+      Mu2: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\mu2_fes2022.nc
+      N2: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\n2_fes2022.nc
+      N4: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\n4_fes2022.nc
+      Nu2: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\nu2_fes2022.nc
+      O1: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\o1_fes2022.nc
+      P1: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\p1_fes2022.nc
+      Q1: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\q1_fes2022.nc
+      R2: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\r2_fes2022.nc
+      S1: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\s1_fes2022.nc
+      S2: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\s2_fes2022.nc
+      S4: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\s4_fes2022.nc
+      Sa: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\sa_fes2022.nc
+      Ssa: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\ssa_fes2022.nc
+      T2: E:\CoastSat-master\CoastSat-master\examples\tide_model_clipping\fes2022_by_latitude\ocean_tide_20N_40N\t2_fes2022.nc
+    phase: phase

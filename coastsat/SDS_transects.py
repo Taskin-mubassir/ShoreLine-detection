@@ -95,21 +95,30 @@ def draw_transects(output, settings):
     sitename = settings['inputs']['sitename']
     filepath = os.path.join(settings['inputs']['filepath'], sitename)
 
+    print("|File path: " + sitename)
+
+    # Create transformer to convert from UTM to WGS84 (lon/lat) with always_xy=True for consistent (X, Y) order
+    from pyproj import Transformer
+    transformer = Transformer.from_crs(f"EPSG:{settings['output_epsg']}", "EPSG:4326", always_xy=True)
+
     # plot the mapped shorelines
     fig1 = plt.figure()
     ax1 = fig1.add_subplot(111)
     ax1.axis('equal')
-    ax1.set_xlabel('Eastings [m]')
-    ax1.set_ylabel('Northings [m]')
+    ax1.set_xlabel('Longitude')
+    ax1.set_ylabel('Latitude')
     ax1.grid(linestyle=':', color='0.5')
     for i in range(len(output['shorelines'])):
         sl = output['shorelines'][i]
+        # Convert shoreline from UTM to lon/lat (always_xy=True ensures consistent (X,Y) order)
+        # transformer.transform(easting, northing) with always_xy=True returns (longitude, latitude)
+        lonlat = np.array([transformer.transform(sl[j, 0], sl[j, 1]) for j in range(len(sl))])
         date = output['dates'][i]
-        ax1.plot(sl[:, 0], sl[:, 1], '.', markersize=3, label=date.strftime('%d-%m-%Y'))
+        ax1.plot(lonlat[:, 0], lonlat[:, 1], '.', markersize=3, label=date.strftime('%d-%m-%Y'))
 #    ax1.legend()
     fig1.set_tight_layout(True)
     mng = plt.get_current_fig_manager()                                         
-    mng.window.showMaximized()
+    # mng.window.showMaximized()
     ax1.set_title('Click two points to define each transect (first point is the ' +
                   'origin of the transect and is landwards, second point seawards).\n'+
                   'When all transects have been defined, click on <ENTER>', fontsize=16)
@@ -117,13 +126,24 @@ def draw_transects(output, settings):
     # initialise transects dict
     transects = dict([])
     counter = 0
+    # Create transformer to convert from WGS84 back to UTM (always_xy=True for consistent order)
+    transformer_back = Transformer.from_crs("EPSG:4326", f"EPSG:{settings['output_epsg']}", always_xy=True)
+    
     # loop until user breaks it by click <enter>
     while 1:
-        # let user click two points
-        pts = ginput(n=2, timeout=-1)
-        if len(pts) > 0:
-            origin = pts[0]
-        # if user presses <enter>, no points are selected
+        # let user click two points (in lon/lat on the plot)
+        pts = ginput(n=2, timeout=30)
+        if len(pts) == 2:
+            # pts[i] = (longitude, latitude) from the plot
+            # Convert clicked points from lon/lat back to UTM for storage
+            utm_pts = []
+            for pt in pts:
+                lon, lat = pt  # pts from ginput are in plot order (x, y) = (lon, lat)
+                # transformer_back.transform(lon, lat) with always_xy=True returns (easting, northing)
+                utm_x, utm_y = transformer_back.transform(lon, lat)
+                utm_pts.append([utm_x, utm_y])
+            transect = np.array(utm_pts)
+        # if user presses <enter>, no points are selected or timeout occurs
         else:
             # save figure as .jpg
             fig1.gca().set_title('Transect locations', fontsize=16)
@@ -136,23 +156,17 @@ def draw_transects(output, settings):
             # break the loop
             break
         
-        # add selectect points to the transect dict
+        # add selected points to the transect dict
         counter = counter + 1
-        transect = np.array([pts[0], pts[1]])
-        
-        # alternative of making the transect the origin, orientation and length
-#        temp = np.array(pts[1]) - np.array(origin)
-#        phi = np.arctan2(temp[1], temp[0])
-#        orientation = -(phi*180/np.pi - 90)
-#        length = np.linalg.norm(temp)
-#        transect = create_transect(origin, orientation, length)
         
         transects[str(counter)] = transect
         
-        # plot the transects on the figure
-        ax1.plot(transect[:,0], transect[:,1], 'b-', lw=2.5)
-        ax1.plot(transect[0,0], transect[0,1], 'rx', markersize=10)
-        ax1.text(transect[-1,0], transect[-1,1], str(counter), size=16,
+        # plot the transects on the figure (convert UTM back to lon/lat for visualization)
+        # transformer.transform(easting, northing) with always_xy=True returns (longitude, latitude)
+        lonlat_transect = np.array([transformer.transform(transect[j, 0], transect[j, 1]) for j in range(len(transect))])
+        ax1.plot(lonlat_transect[:, 0], lonlat_transect[:, 1], 'b-', lw=2.5)
+        ax1.plot(lonlat_transect[0, 0], lonlat_transect[0, 1], 'rx', markersize=10)
+        ax1.text(lonlat_transect[-1, 0], lonlat_transect[-1, 1], str(counter), size=16,
                  bbox=dict(boxstyle="square", ec='k',fc='w'))
         plt.draw()
         
